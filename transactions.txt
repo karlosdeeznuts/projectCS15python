@@ -1,0 +1,7 @@
+2025-09-29 19:05:54.734900, karlos, Deposit, 120.0, Balance: 120.0
+2025-09-29 19:06:04.799694, karlos, Withdraw, 100.0, Balance: 20.0
+2025-09-29 19:16:15.692137, karlos, Deposit, 120.0, Fee: 0, Balance: 140.0
+2025-09-29 19:16:21.307701, karlos, Withdraw, 100.0, Fee: 10, Balance: 30.0
+2025-09-29 19:21:02.501485, dees, Deposit, 10000.0, Fee: 0, Balance: 10000.0
+2025-09-29 19:21:20.686585, dees, Transfer Sent -> karlos, 3000.0, Fee: 15, Balance: 6985.0
+2025-09-29 19:21:20.686998, karlos, Transfer Received -> dees, 3000.0, Fee: 0, Balance: 3030.0
