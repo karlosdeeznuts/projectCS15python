@@ -1,2 +1,4 @@
 karlos,12345678,3030.0
 dees,nuts123,6985.0
+testusername,testpass,0.0
+test,test,0.0
